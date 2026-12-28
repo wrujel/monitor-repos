@@ -1,7 +1,7 @@
 ## 📊 Summary:
 <p><ul>
             <li><span>Number of Repos: 16</span></li>
-            <li><span>Last Update: Sat, 26 Dec 2026 04:32:10 GMT</span></li>
+            <li><span>Last Update: Mon, 28 Dec 2026 04:32:47 GMT</span></li>
             <li><span>Active: 16</span></li>
             <li><span>Deploy Down: 0</span></li>
             <li><span>Archive: 0</span></li>
@@ -50,7 +50,7 @@
                                   <td>✅</td>
                                 </tr><tr>
                                   <td><a href="https://github.com/wrujel/netflix-clone">netflix-clone</a></td>
-                                  <td><a href="https://movies-app-o2ff-git-main-wrujels-projects.vercel.app">Link</a></td>
+                                  <td><a href="https://movies-app-demo-test.vercel.app/">Link</a></td>
                                   <td>✅</td>
                                 </tr><tr>
                                   <td><a href="https://github.com/wrujel/portfolio-web-template">portfolio-web-template</a></td>
