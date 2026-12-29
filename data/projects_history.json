@@ -141,5 +141,11 @@
         "to": "https://leetcode-ui.wilfredo-rujel.workers.dev/"
       }
     ]
+  },
+  {
+    "repo": "vision-rust",
+    "repoUrl": "https://github.com/wrujel/vision-rust",
+    "url": "https://vision-rust-eta.vercel.app",
+    "changes": []
   }
 ]

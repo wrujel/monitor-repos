@@ -108,6 +108,15 @@
     "service": "vercel"
   },
   {
+    "repo": "vision-rust",
+    "title": "vision-rust",
+    "repoUrl": "https://github.com/wrujel/vision-rust",
+    "url": "https://vision-rust-eta.vercel.app",
+    "archived": false,
+    "visibility": "public",
+    "service": "vercel"
+  },
+  {
     "repo": "webpage-gpt",
     "title": "webpage-gpt",
     "repoUrl": "https://github.com/wrujel/webpage-gpt",
